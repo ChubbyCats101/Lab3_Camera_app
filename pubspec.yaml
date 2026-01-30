@@ -1,0 +1,25 @@
+name: flutter_application_camera
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.10.8
+
+dependencies:
+  flutter:
+    sdk: flutter
+  camera: ^0.11.0+2
+  gallery_saver_plus: ^3.0.5
+  image: ^4.2.0
+  path_provider: ^2.1.4
+  path: ^1.9.0
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
